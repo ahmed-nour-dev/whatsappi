@@ -1,0 +1,51 @@
+{
+    "name": "ahmednour/laravel-whatsapp-cloud-api",
+    "description": "A Laravel client for the Meta WhatsApp Cloud API — messages, templates, media, phone numbers, flows, QR codes, analytics and more, mirroring the official Postman collection.",
+    "keywords": ["laravel", "whatsapp", "whatsapp-cloud-api", "meta", "graph-api", "messaging", "notifications"],
+    "homepage": "https://github.com/ahmed-nour-dev/laravel-whatsapp-cloud-api",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ahmed Nour",
+            "homepage": "https://github.com/ahmed-nour-dev",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/http": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.18",
+        "orchestra/testbench": "^10.0|^11.0",
+        "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "AhmedNour\\WhatsAppCloudApi\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AhmedNour\\WhatsAppCloudApi\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "lint": "vendor/bin/pint --test",
+        "format": "vendor/bin/pint"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "AhmedNour\\WhatsAppCloudApi\\WhatsAppCloudApiServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
