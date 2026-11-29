@@ -1,8 +1,19 @@
 {
     "name": "ahmednour/laravel-whatsapp-cloud-api",
     "description": "A Laravel client for the Meta WhatsApp Cloud API — messages, templates, media, phone numbers, flows, QR codes, analytics and more, mirroring the official Postman collection.",
-    "keywords": ["laravel", "whatsapp", "whatsapp-cloud-api", "meta", "graph-api", "messaging", "notifications"],
-    "homepage": "https://github.com/ahmed-nour-dev/laravel-whatsapp-cloud-api",
+    "keywords": [
+        "laravel",
+        "whatsapp",
+        "whatsapp-cloud-api",
+        "meta",
+        "graph-api",
+        "messaging",
+        "notifications",
+        "whatsapp-business",
+        "cloud-api",
+        "webhooks"
+    ],
+    "homepage": "https://github.com/ahmed-nour-dev/whatsappi",
     "license": "MIT",
     "authors": [
         {
@@ -11,6 +22,10 @@
             "role": "Developer"
         }
     ],
+    "support": {
+        "issues": "https://github.com/ahmed-nour-dev/whatsappi/issues",
+        "source": "https://github.com/ahmed-nour-dev/whatsappi"
+    },
     "require": {
         "php": "^8.2",
         "illuminate/http": "^12.0|^13.0",
