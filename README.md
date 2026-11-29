@@ -1,5 +1,10 @@
 # Laravel WhatsApp Cloud API
 
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/ahmednour/laravel-whatsapp-cloud-api.svg)](https://packagist.org/packages/ahmednour/laravel-whatsapp-cloud-api)
+[![Tests](https://github.com/ahmed-nour-dev/whatsappi/actions/workflows/tests.yml/badge.svg)](https://github.com/ahmed-nour-dev/whatsappi/actions/workflows/tests.yml)
+[![Total Downloads](https://img.shields.io/packagist/dt/ahmednour/laravel-whatsapp-cloud-api.svg)](https://packagist.org/packages/ahmednour/laravel-whatsapp-cloud-api)
+[![License](https://img.shields.io/packagist/l/ahmednour/laravel-whatsapp-cloud-api.svg)](LICENSE)
+
 A Laravel client for [Meta's WhatsApp Cloud API](https://developers.facebook.com/docs/whatsapp/cloud-api) —
 messages, templates, media, phone numbers, flows, QR codes, analytics, commerce settings and webhook
 verification, mirroring the official "WhatsApp Cloud API" Postman collection.
@@ -8,11 +13,18 @@ Extracted from a production Laravel app where it drives templated notifications,
 delivery, and webhook-driven template status sync — kept generic here so it can be reused across
 projects instead of copy-pasted.
 
+## Requirements
+
+- PHP 8.2+ (8.3+ for Laravel 13)
+- Laravel 12 or 13
+
 ## Installation
 
 ```bash
 composer require ahmednour/laravel-whatsapp-cloud-api
 ```
+
+The service provider is registered automatically through Laravel package discovery.
 
 Publish the config file:
 
@@ -144,6 +156,16 @@ composer test
 composer lint
 ```
 
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what has changed between releases.
+
+## Contributing
+
+Issues and pull requests are welcome at
+[ahmed-nour-dev/whatsappi](https://github.com/ahmed-nour-dev/whatsappi). Please run
+`composer test` and `composer lint` before opening a pull request.
+
 ## License
 
-MIT.
+The MIT License (MIT). See [LICENSE](LICENSE) for details.
